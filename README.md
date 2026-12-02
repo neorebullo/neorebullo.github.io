@@ -11,7 +11,7 @@ with SMDC Services Corporation.
 
 - React 19 and TanStack Start, prerendered to static HTML
 - Tailwind CSS
-- Hosted on GitHub Pages, built and tested with GitHub Actions
+- Hosted on Cloudflare Workers, built with GitHub Actions
 
 ## Contact
 
